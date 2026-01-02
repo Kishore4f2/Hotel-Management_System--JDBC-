@@ -3,3 +3,4 @@ com\hotel\servlet\ReserveServlet.class
 com\hotel\util\DBConnection.class
 com\hotel\servlet\DeleteServlet.class
 com\hotel\servlet\ViewServlet.class
+com\hotel\util\CloudDBInitializer.class

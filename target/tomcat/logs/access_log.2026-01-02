@@ -21,3 +21,16 @@
 0:0:0:0:0:0:0:1 - - [02/Jan/2026:11:51:00 +0530] "POST /HotelSystem/reserve HTTP/1.1" 302 - http-bio-8080-exec-9 199
 0:0:0:0:0:0:0:1 - - [02/Jan/2026:11:51:00 +0530] "GET /HotelSystem/index.html?msg=success HTTP/1.1" 200 4738 http-bio-8080-exec-9 6
 0:0:0:0:0:0:0:1 - - [02/Jan/2026:11:51:10 +0530] "GET /HotelSystem/view HTTP/1.1" 200 1175 http-bio-8080-exec-4 109
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:12 +0530] "GET /HotelSystem/reserve.html HTTP/1.1" 200 1231 http-bio-8080-exec-7 143
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:22 +0530] "POST /HotelSystem/reserve HTTP/1.1" 302 - http-bio-8080-exec-7 633
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:22 +0530] "GET /HotelSystem/index.html?msg=success HTTP/1.1" 304 - http-bio-8080-exec-7 3
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:25 +0530] "GET /HotelSystem/view HTTP/1.1" 200 1431 http-bio-8080-exec-7 152
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:33 +0530] "GET /HotelSystem/index.html HTTP/1.1" 304 - http-bio-8080-exec-7 5
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:36 +0530] "GET /HotelSystem/update.html HTTP/1.1" 304 - http-bio-8080-exec-7 6
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:49 +0530] "GET /HotelSystem/delete.html HTTP/1.1" 304 - http-bio-8080-exec-7 13
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:54 +0530] "POST /HotelSystem/delete HTTP/1.1" 302 - http-bio-8080-exec-7 112
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:54 +0530] "GET /HotelSystem/index.html?msg=delete_success HTTP/1.1" 304 - http-bio-8080-exec-7 6
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:50:56 +0530] "GET /HotelSystem/view HTTP/1.1" 200 1175 http-bio-8080-exec-7 215
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:51:10 +0530] "POST /HotelSystem/delete HTTP/1.1" 302 - http-bio-8080-exec-7 84
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:51:11 +0530] "GET /HotelSystem/index.html?msg=delete_success HTTP/1.1" 304 - http-bio-8080-exec-7 5
+0:0:0:0:0:0:0:1 - - [02/Jan/2026:12:51:12 +0530] "GET /HotelSystem/view HTTP/1.1" 200 915 http-bio-8080-exec-7 57
