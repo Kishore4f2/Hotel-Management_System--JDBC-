@@ -1,0 +1,5 @@
+com\hotel\servlet\UpdateServlet.class
+com\hotel\servlet\ReserveServlet.class
+com\hotel\util\DBConnection.class
+com\hotel\servlet\DeleteServlet.class
+com\hotel\servlet\ViewServlet.class
